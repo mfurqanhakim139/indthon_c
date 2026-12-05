@@ -1,0 +1,48 @@
+﻿dari matematika impor faktorial, luas_lingkaran
+
+cetak("=== 1. MODUL & FUNGSI REKURSIF ===")
+cetak("5! =", faktorial(5))
+cetak("Luas lingkaran r=7:", luas_lingkaran(7))
+
+cetak("\n=== 2. KOLEKSI, IRISAN (SLICING), & PERULANGAN ===")
+nilai_ujian = [78, 85, 92, 64, 95, 88]
+nilai_ujian.urut()
+cetak("Urutan nilai :", nilai_ujian)
+cetak("3 nilai tertinggi:", nilai_ujian[-3:])
+cetak("Rata-rata    :", jumlah(nilai_ujian) / panjang(nilai_ujian))
+
+cetak("\n=== 3. CLOSURE & LAMBDA ===")
+fungsi buat_pengali(faktor):
+    kembalikan lambda x: x * faktor
+
+kali_tiga = buat_pengali(3)
+cetak("Hasil closure 3 x 14 =", kali_tiga(14))
+
+cetak("\n=== 4. OOP: KELAS & PEWARISAN ===")
+kelas Mahasiswa:
+    fungsi __inisialisasi__(diri, nama, nim):
+        diri.nama = nama
+        diri.nim = nim
+
+    fungsi profil(diri):
+        kembalikan diri.nama + " (" + diri.nim + ")"
+
+kelas AsistenDosen(Mahasiswa):
+    fungsi __inisialisasi__(diri, nama, nim, mata_kuliah):
+        diri.nama = nama
+        diri.nim = nim
+        diri.mata_kuliah = mata_kuliah
+
+    fungsi info_tugas(diri):
+        cetak("Asisten:", diri.profil(), "- MK:", diri.mata_kuliah)
+
+asisten = AsistenDosen("Rizky Pratama", "202401015", "Teknik Kompilasi")
+asisten.info_tugas()
+
+cetak("\n=== 5. PENANGANAN EKSEPSI (COBA / TANGKAP / AKHIRNYA) ===")
+coba:
+    hasil = 100 / 0
+tangkap KesalahanPembagianNol sebagai galat:
+    cetak("Tertangkap dengan aman ->", galat)
+akhirnya:
+    cetak("Blok akhirnya selalu dijalankan.")

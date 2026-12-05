@@ -1,0 +1,12 @@
+﻿INDTHON v1.0.0 — Bahasa Pemrograman Bergaya Python dalam Bahasa Indonesia
+========================================================================
+
+Cara Penggunaan dari Terminal (CMD / PowerShell):
+1. Mode Interaktif (REPL):
+   indthon
+
+2. Menjalankan Berkas Program (.indo):
+   indthon nama_program.indo
+
+3. Melihat Token Leksikal & Pohon Sintaks (AST):
+   indthon nama_program.indo --token --ast

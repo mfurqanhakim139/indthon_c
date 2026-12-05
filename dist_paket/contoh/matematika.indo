@@ -1,0 +1,9 @@
+﻿PHI = 3.14159
+
+fungsi faktorial(n):
+    jika n <= 1:
+        kembalikan 1
+    kembalikan n * faktorial(n - 1)
+
+fungsi luas_lingkaran(r):
+    kembalikan PHI * (r ** 2)
